@@ -90,6 +90,7 @@ st.markdown(
 query = st.text_input(
     "🔎 Ask a question",
     placeholder="e.g. We're having a database issue right now or How are our systems looking",
+    max_chars = 250
 )
 
 run = st.button("Run Search", use_container_width=True)
